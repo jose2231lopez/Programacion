@@ -1,0 +1,11 @@
+[
+    {
+        "habitacion": "101",
+        "integrantes": [
+            "Angel",
+            "Felipe"
+        ],
+        "total_personas": 2,
+        "activa": true
+    }
+]
